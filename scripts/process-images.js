@@ -6,7 +6,7 @@ import exifReader from 'exif-reader';
 
 const INPUT_DIR = path.resolve('photo');
 const OUTPUT_BASE = path.resolve('public/images');
-const DATA_FILE = path.resolve('src/data/photos.json');
+const DATA_FILE = path.resolve('public/photos.json');
 
 const SIZES = {
   gallery: { width: 800, suffix: '-gallery', quality: 80 },
@@ -20,7 +20,7 @@ async function processImages() {
   if (!fs.existsSync(OUTPUT_BASE)) {
     fs.mkdirSync(OUTPUT_BASE, { recursive: true });
   }
-  
+
   // Ensure src/data exists
   const dataDir = path.dirname(DATA_FILE);
   if (!fs.existsSync(dataDir)) {
@@ -43,14 +43,14 @@ async function processImages() {
 
     const image = sharp(filePath);
     const metadata = await image.metadata();
-    
+
     let exifData = {};
     if (metadata.exif) {
-        try {
-            exifData = exifReader(metadata.exif);
-        } catch (e) {
-            console.warn(`Could not read EXIF for ${file}:`, e.message);
-        }
+      try {
+        exifData = exifReader(metadata.exif);
+      } catch (e) {
+        console.warn(`Could not read EXIF for ${file}:`, e.message);
+      }
     }
 
     const baseData = {
@@ -86,22 +86,22 @@ async function processImages() {
       for (const format of FORMATS) {
         const outputFilename = `${fileName}${config.suffix}.${format}`;
         const outputPath = path.join(outputDir, outputFilename);
-        
+
         // Skip if already exists to save time on re-runs, unless force update needed
         if (!fs.existsSync(outputPath)) {
-            let pipeline = image.clone().resize({ width: config.width, withoutEnlargement: true });
-            
-            if (format === 'jpg') {
-                pipeline = pipeline.jpeg({ quality: config.quality, mozjpeg: true });
-            } else if (format === 'webp') {
-                pipeline = pipeline.webp({ quality: config.quality });
-            } else if (format === 'avif') {
-                pipeline = pipeline.avif({ quality: config.quality }); 
-            }
-            
-            await pipeline.toFile(outputPath);
+          let pipeline = image.clone().resize({ width: config.width, withoutEnlargement: true });
+
+          if (format === 'jpg') {
+            pipeline = pipeline.jpeg({ quality: config.quality, mozjpeg: true });
+          } else if (format === 'webp') {
+            pipeline = pipeline.webp({ quality: config.quality });
+          } else if (format === 'avif') {
+            pipeline = pipeline.avif({ quality: config.quality });
+          }
+
+          await pipeline.toFile(outputPath);
         }
-        
+
         baseData.sources[type][format] = `/images/${fileName}/${outputFilename}`;
       }
     }

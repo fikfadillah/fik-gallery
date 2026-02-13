@@ -1,0 +1,232 @@
+[
+  {
+    "id": "first-man",
+    "originalName": "first-man.png",
+    "width": 1856,
+    "height": 2304,
+    "aspectRatio": 0.8055555555555556,
+    "exif": {
+      "camera": null
+    },
+    "sources": {
+      "gallery": {
+        "avif": "/images/first-man/first-man-gallery.avif",
+        "webp": "/images/first-man/first-man-gallery.webp",
+        "jpg": "/images/first-man/first-man-gallery.jpg"
+      },
+      "lightbox": {
+        "avif": "/images/first-man/first-man-lightbox.avif",
+        "webp": "/images/first-man/first-man-lightbox.webp",
+        "jpg": "/images/first-man/first-man-lightbox.jpg"
+      }
+    },
+    "placeholder": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADQAwCdASoUABkAPzmKuVOvKaWkMAgB4CcJQBibBCqc/JX/WtOI+3gA/s6fAntr7xfMsG2o06pc+94LoaYp3Yjs6qOx3dS+XilAPvA9iKZjDTNtySVr+MvmOO1sYa7p0PD8BFh2uUpAAAAA"
+  },
+  {
+    "id": "my first wife",
+    "originalName": "my first wife.png",
+    "width": 1792,
+    "height": 2400,
+    "aspectRatio": 0.7466666666666667,
+    "exif": {
+      "camera": null
+    },
+    "sources": {
+      "gallery": {
+        "avif": "/images/my first wife/my first wife-gallery.avif",
+        "webp": "/images/my first wife/my first wife-gallery.webp",
+        "jpg": "/images/my first wife/my first wife-gallery.jpg"
+      },
+      "lightbox": {
+        "avif": "/images/my first wife/my first wife-lightbox.avif",
+        "webp": "/images/my first wife/my first wife-lightbox.webp",
+        "jpg": "/images/my first wife/my first wife-lightbox.jpg"
+      }
+    },
+    "placeholder": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAADwBACdASoUABsAPzmOwVcvKaejqAqp4CcJQBkagXotMov9RSPCYd8P6LEti7E5OwAA/rpPOFRoX1W15kB5X/qlC1KWhdMkEWlKETc06xgSigaM2LJfBmOnOVy+aKm5YecBQwaQKv4M3IwcLWHppbCLOJ4/4UHJMzHgauJPLVA4zJ9l5atdFTwQpS9bcsmhH+EIqRvUrkiWsmfu4pZXSI2UKWgivCTJWvfjUAIkJITta4908jgl7mBR4y6yiAAA"
+  },
+  {
+    "id": "my wife 1",
+    "originalName": "my wife 1.png",
+    "width": 1696,
+    "height": 2528,
+    "aspectRatio": 0.6708860759493671,
+    "exif": {
+      "camera": null
+    },
+    "sources": {
+      "gallery": {
+        "avif": "/images/my wife 1/my wife 1-gallery.avif",
+        "webp": "/images/my wife 1/my wife 1-gallery.webp",
+        "jpg": "/images/my wife 1/my wife 1-gallery.jpg"
+      },
+      "lightbox": {
+        "avif": "/images/my wife 1/my wife 1-lightbox.avif",
+        "webp": "/images/my wife 1/my wife 1-lightbox.webp",
+        "jpg": "/images/my wife 1/my wife 1-lightbox.jpg"
+      }
+    },
+    "placeholder": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAAAwBQCdASoUAB4APzmQulWvKiWjMBgIAeAnCWQAttn/4F3C4AFoXKS5iEVEDnUlNPq4wAD8Uq0ZxP3qw03yLU87SjJefkQMPDHLHTnaWY/Ggiz2hZNMtyDWMLsnMwFQdZ9UZs+HK4cdMCttdeTidyuy588u/TY/hC5AG+NFIDu9vVd6F52bMZyJk2p210DwssMFT7owuJXFXvtub9GshTwRHMThDT22FU+yDUqdfmzMNuFPEIhw7sTYFQ4C4oGYK/wHZA1gAAA="
+  },
+  {
+    "id": "my wife 2",
+    "originalName": "my wife 2.png",
+    "width": 1696,
+    "height": 2496,
+    "aspectRatio": 0.6794871794871795,
+    "exif": {
+      "camera": null
+    },
+    "sources": {
+      "gallery": {
+        "avif": "/images/my wife 2/my wife 2-gallery.avif",
+        "webp": "/images/my wife 2/my wife 2-gallery.webp",
+        "jpg": "/images/my wife 2/my wife 2-gallery.jpg"
+      },
+      "lightbox": {
+        "avif": "/images/my wife 2/my wife 2-lightbox.avif",
+        "webp": "/images/my wife 2/my wife 2-lightbox.webp",
+        "jpg": "/images/my wife 2/my wife 2-lightbox.jpg"
+      }
+    },
+    "placeholder": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAAAwBQCdASoUAB0APzmOwVcvKaejqAqp4CcJYgCdMwnBqfAL7qHWLqkptE02O68wVxp2gAD913eBzzL3Apc4u+lgun2CSaKxDCKbCaFCK1pMeOyAPkwPp1GKjHJYUFN22/MKZFI987vb7iDpDDjDqHG452Syz5Q6bK0OZdb9V+86ds6+mA3a46eKuJn1OOFvwXtZAr2Nv/iMGylcU52Qy1WeE0m95AAA"
+  },
+  {
+    "id": "my wife 3",
+    "originalName": "my wife 3.png",
+    "width": 1792,
+    "height": 2400,
+    "aspectRatio": 0.7466666666666667,
+    "exif": {
+      "camera": null
+    },
+    "sources": {
+      "gallery": {
+        "avif": "/images/my wife 3/my wife 3-gallery.avif",
+        "webp": "/images/my wife 3/my wife 3-gallery.webp",
+        "jpg": "/images/my wife 3/my wife 3-gallery.jpg"
+      },
+      "lightbox": {
+        "avif": "/images/my wife 3/my wife 3-lightbox.avif",
+        "webp": "/images/my wife 3/my wife 3-lightbox.webp",
+        "jpg": "/images/my wife 3/my wife 3-lightbox.jpg"
+      }
+    },
+    "placeholder": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAAAwBQCdASoUABsAPzmEvVavJ6YjsBgIAeAnCWUAzcA0b+F1VD4ibwxyJF2PsJzIpfNPcAD+8MtH6jrwpXZ4PTLdgTyFTrlm2a9uHRlwLyyzB1AryfU+gczZ1+D/ipkxbr6K/U28ddwfTZHDL5iFFNEKShp+GqQTrEMKbfXgwf3oaxayvy7tPzfAnSK4lPJuRTSvQg2SW3W0AA=="
+  },
+  {
+    "id": "my wife 4",
+    "originalName": "my wife 4.png",
+    "width": 1792,
+    "height": 2400,
+    "aspectRatio": 0.7466666666666667,
+    "exif": {
+      "camera": null
+    },
+    "sources": {
+      "gallery": {
+        "avif": "/images/my wife 4/my wife 4-gallery.avif",
+        "webp": "/images/my wife 4/my wife 4-gallery.webp",
+        "jpg": "/images/my wife 4/my wife 4-gallery.jpg"
+      },
+      "lightbox": {
+        "avif": "/images/my wife 4/my wife 4-lightbox.avif",
+        "webp": "/images/my wife 4/my wife 4-lightbox.webp",
+        "jpg": "/images/my wife 4/my wife 4-lightbox.jpg"
+      }
+    },
+    "placeholder": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAQBQCdASoUABsAPzmQvFWvKiYjMBgIAeAnCUAZGoEGyQkR0URb8vbPGG/3E5uGwxd4APB298HXvMFrDLj174uwI+0WBry9H33Z1BtPRXfnvQXHAk/ebziIWKYcU9EcQYd8byU7rWHSZcHQorqmGYuds/3R2oZK5+jtJz1RpjKHwvO80+KxKw/pPjFQO0+nHBiYi8BO1xzU0buAAAA="
+  },
+  {
+    "id": "my wife 5",
+    "originalName": "my wife 5.png",
+    "width": 1792,
+    "height": 2400,
+    "aspectRatio": 0.7466666666666667,
+    "exif": {
+      "camera": null
+    },
+    "sources": {
+      "gallery": {
+        "avif": "/images/my wife 5/my wife 5-gallery.avif",
+        "webp": "/images/my wife 5/my wife 5-gallery.webp",
+        "jpg": "/images/my wife 5/my wife 5-gallery.jpg"
+      },
+      "lightbox": {
+        "avif": "/images/my wife 5/my wife 5-lightbox.avif",
+        "webp": "/images/my wife 5/my wife 5-lightbox.webp",
+        "jpg": "/images/my wife 5/my wife 5-lightbox.jpg"
+      }
+    },
+    "placeholder": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAABQBQCdASoUABsAPzmOu1WvKiYjMBgIAeAnCWMAyNQQrnx0fyIfRRYH6KurSjgiRVeFTQAA/ujbhHOkHV/NcBQFTXzKK/KJpLxHaLqvyKuoPzsyxOBeFq4s1GlM5XRLx2hGN5gmxiSnb4sd1DcwAJmp/rTY6J4RIcaf91ocnvEZOyPY6A2yVLkm36Bt73VaarfFlvv4AAA="
+  },
+  {
+    "id": "my wife 6",
+    "originalName": "my wife 6.png",
+    "width": 765,
+    "height": 1024,
+    "aspectRatio": 0.7470703125,
+    "exif": {
+      "camera": null
+    },
+    "sources": {
+      "gallery": {
+        "avif": "/images/my wife 6/my wife 6-gallery.avif",
+        "webp": "/images/my wife 6/my wife 6-gallery.webp",
+        "jpg": "/images/my wife 6/my wife 6-gallery.jpg"
+      },
+      "lightbox": {
+        "avif": "/images/my wife 6/my wife 6-lightbox.avif",
+        "webp": "/images/my wife 6/my wife 6-lightbox.webp",
+        "jpg": "/images/my wife 6/my wife 6-lightbox.jpg"
+      }
+    },
+    "placeholder": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAAAQBQCdASoUABsAPzmQvlevKaYjqAqp4CcJZADE2y6oOohx7/kE39lyfh1xK69ixy4QAP6zVDS70kvR1KH8j38elSdAIGHHoz0QhJEE3M9kTEQpymKB+VVUNYctEaP18G6y3ag5XomraJkEnx7dfSbDdECBIUGyzjUJCiA+wt/FWNd6D19Oxhc7Hp4U5wNg1I9utCT4QN4k3RQ1nmsrEsCfDLqYolWnucPx7zOQTwtJh/ECWl7MJZ7gAAA="
+  },
+  {
+    "id": "my wife 7",
+    "originalName": "my wife 7.png",
+    "width": 751,
+    "height": 1024,
+    "aspectRatio": 0.7333984375,
+    "exif": {
+      "camera": null
+    },
+    "sources": {
+      "gallery": {
+        "avif": "/images/my wife 7/my wife 7-gallery.avif",
+        "webp": "/images/my wife 7/my wife 7-gallery.webp",
+        "jpg": "/images/my wife 7/my wife 7-gallery.jpg"
+      },
+      "lightbox": {
+        "avif": "/images/my wife 7/my wife 7-lightbox.avif",
+        "webp": "/images/my wife 7/my wife 7-lightbox.webp",
+        "jpg": "/images/my wife 7/my wife 7-lightbox.jpg"
+      }
+    },
+    "placeholder": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAAAQBQCdASoUABsAPzmGvVavKCYjsBgIAeAnCWQAuwAQ3ebQwNGH/LiJCurCnwAtorQAAP3LcbgYx2yxbYkmHFVj6PB0gJFSQp45u0EdpuLVC0M/kdUhIY7HvrdqP+KJ+QsILEo1G/avxFL7pCNLlW/l1N+k/3UA3eI9rfOMi28qWJtXL5ML3KYWTyYolZPakwrNtORmLGVDV5LG5wbNDXC3wAA="
+  },
+  {
+    "id": "my wife 8",
+    "originalName": "my wife 8.png",
+    "width": 1696,
+    "height": 2496,
+    "aspectRatio": 0.6794871794871795,
+    "exif": {
+      "camera": null
+    },
+    "sources": {
+      "gallery": {
+        "avif": "/images/my wife 8/my wife 8-gallery.avif",
+        "webp": "/images/my wife 8/my wife 8-gallery.webp",
+        "jpg": "/images/my wife 8/my wife 8-gallery.jpg"
+      },
+      "lightbox": {
+        "avif": "/images/my wife 8/my wife 8-lightbox.avif",
+        "webp": "/images/my wife 8/my wife 8-lightbox.webp",
+        "jpg": "/images/my wife 8/my wife 8-lightbox.jpg"
+      }
+    },
+    "placeholder": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAAAwBQCdASoUAB0APzGAtlOuqCUisAwB0CYJbACuSzwB0bapmqQXrXOflpqKZxb1N4QzWAD+rrkrVgvb2ZMhAG+b8/nG8t+Qdpm37CyMFjqTMPIypOaYxcEIhKkysaV4RXWOjolpT7v0gj9inS35yngsZks7Qx7W62mb30Z7PSL/UAb/+l4Eqd+L+nS82oKjwXQ9RkQcN9JgBYpZ1j3OV8DyccwAAA=="
+  }
+]

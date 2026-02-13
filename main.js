@@ -21,7 +21,7 @@ const lightboxMeta = document.getElementById('lightboxMeta');
 // Fetch and Init
 async function init() {
     try {
-        const response = await fetch('/src/data/photos.json');
+        const response = await fetch('/photos.json');
         if (!response.ok) throw new Error('Failed to load photos');
         allPhotos = await response.json();
         filteredPhotos = [...allPhotos];
