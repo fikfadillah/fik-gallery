@@ -1,0 +1,17 @@
+{
+  "name": "gallery-photo",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "generate-images": "node scripts/process-images.js",
+    "build": "npm run generate-images && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "exif-reader": "^2.0.3",
+    "sharp": "^0.34.5",
+    "vite": "^7.3.1"
+  }
+}
